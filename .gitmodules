@@ -1,0 +1,3 @@
+[submodule "external/clixxi"]
+	path = external/clixxi
+	url = https://github.com/asyqew/clixxi.git
